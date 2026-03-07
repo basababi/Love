@@ -9,7 +9,7 @@ const characters = [
   { src: `${process.env.PUBLIC_URL}/characters/c (8).jpg`, top: "50%", left: "87%", size: 190 },
   { src: `${process.env.PUBLIC_URL}/characters/c (6).jpg`, top: "58%", left: "5%",  size: 230 },
   { src: `${process.env.PUBLIC_URL}/characters/c (7).jpg`, top: "68%", left: "72%", size: 200 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (5).jpg`, top: "78%", left: "22%", size: 180 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (10).jpg`, top: "78%", left: "22%", size: 180 },
 ];
 
 const memoryPhotos = [
