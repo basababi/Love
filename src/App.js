@@ -2,14 +2,14 @@ import React, { useEffect, useRef, useState } from "react";
 import "./App.css";
 
 const characters = [
-  { src: `${process.env.PUBLIC_URL}/characters/c (1).jpg`, top: "5%",  left: "4%",  size: 200 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (2).jpg`, top: "12%", left: "80%", size: 180 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (3).jpg`, top: "30%", left: "8%",  size: 170 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (4).jpg`, top: "20%", left: "62%", size: 220 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (8).jpg`, top: "50%", left: "87%", size: 190 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (6).jpg`, top: "58%", left: "5%",  size: 230 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (7).jpg`, top: "68%", left: "72%", size: 200 },
-  { src: `${process.env.PUBLIC_URL}/characters/c (10).jpg`, top: "78%", left: "22%", size: 180 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (1).jpg`, top: "5%",  left: "4%",  size: 150 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (2).jpg`, top: "12%", left: "80%", size: 130 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (3).jpg`, top: "30%", left: "8%",  size: 120 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (4).jpg`, top: "20%", left: "62%", size: 170 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (8).jpg`, top: "50%", left: "87%", size: 140 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (6).jpg`, top: "58%", left: "5%",  size: 180 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (7).jpg`, top: "68%", left: "72%", size: 150 },
+  { src: `${process.env.PUBLIC_URL}/characters/c (10).jpg`, top: "78%", left: "22%", size: 130 },
 ];
 
 const memoryPhotos = [
