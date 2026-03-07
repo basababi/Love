@@ -150,7 +150,7 @@ const BirthdayPage = () => {
     <div className="birthday-container">
       <audio
         ref={audioRef}
-        src={`${process.env.PUBLIC_URL}/music/background.mp3`}
+        src={`${process.env.PUBLIC_URL}/music/love.mp3`}
         loop
         preload="auto"
       />
